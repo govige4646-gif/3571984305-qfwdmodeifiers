@@ -1,0 +1,1378 @@
+Key	Value
+测试	test(From Google Translate)
+简体中文	English
+简体中文,Simplified Chinese	English,(From Google Translate)
+MOD版修改器	MODModifier
+标志修改	Flag modification
+时间修改	Time modification
+地图修改	Map modification
+杂项修改	Other modification
+画符管理	Character Management
+门派管理	School Management
+人物管理	Character Management
+物品管理	Item Management
+江湖管理	Jianghu Management
+地点管理	Place Management
+建筑管理	Building Management
+植物管理	Plant Management
+BOSS召唤	Summon BOSS
+人物召唤	Character call
+物品添加	Item added
+事件添加	Event added
+天气添加	Weather addition
+成就添加	Achievement added
+简单使用	Simple to use
+更多模组	More modules
+进入	enter
+开局默认弹窗	Default pop-up window
+?	?
+帮助文档	Help Document
++	+
+<	<
+载入帮助文件失败！	Failed to load the help file!
+获取帮助文件内容失败！	Failed to get the content of the help file!
+目录	directory
+内容	content
+文件打开失败!	File opening failed!
+帮助	Help
+鼠标左键单击以显示MOD修改器的帮助	Left click the mouse to display the help of the MOD modifier
+鼠标左键单击以显示MOD修改器的主界面	Left click the mouse to display the main interface of the MOD modifier
+设置	settings
+鼠标左键单击以显示MOD修改器的设置	Click the left mouse button to display the MOD modifier settings
+鼠标左键单击以显示MOD修改器的主界面	Click the left mouse button to display the main interface of the MOD modifier
+语言(Language)	Language (Language)
+设置界面(按左下角的按钮即可返回主界面)	setting interface (press the button in the lower left corner to return to the main interface)
+当前语言就是所选语言	The current language is the selected language
+重新载入存档即可成功应用所选语言	Reload the archive to successfully apply the selected language
+成就界面	Achievement interface
+请开始你的表演!	Please start your show!
+成就解锁	Achievement unlocked
+ID	ID
+解锁数	unlocked number
+解锁	unlock
+全部解锁	unlock all
+成就	Achievements
+解锁成功！	successfully unlocked!
+全部解锁成功！	all unlocked successfully!
+获取相关类失败！	Failed to obtain related classes!
+获取成就失败！	Failed to obtain achievement!
+添加物品	Add item
+物品编号	Item number
+物品数量	Number of items
+选择	selection
+添加	add
+自动搬运	automatic handling
+自动圣品	Automatic Holy Product
+变成镇物	becomes a town
+模糊搜索	fuzzy search
+功法编号	Method number
+全部功法	all exercises
+秘籍编号	Cheat Code
+全部秘籍	all cheats
+符咒编号	spell number
+全部符咒	all spells
+模板物品	template items
+模板	template
+品阶	Grade
+类型	type
+品质	Quality
+美观	Beautiful
+使用模板	use template
+法宝胚胎	Magic Embryo
+上帝法宝	God's magic weapon
+傀儡名字	Puppet name
+傀儡品阶	Puppet level
+傀儡血量	Puppet HP
+傀儡移速	Puppet movement speed
+添加傀儡	add puppet
+横坐标X	abscissa X
+纵坐标Y	ordinate Y
+检查	check
+自动	Automatic
+全部	all
+查找	Find
+名字...	name...
+上一页	Previous
+下一页	Next
+提示:列表没有的,在编号处输物品名字(如:Item_Wood)后点添加。	Tip: If there is no list, enter the item name (such as: Item_Wood) in the number field and click Add.
+选择的物品	selected items
+无	None
+提示:0为不添加功法。为负则随机功法！可输功法名(如:Gong_YaoShou)	Tips: 0 means not adding exercises. Negative, random exercises! Can lose the name of the exercise (e.g. Gong_YaoShou)
+提示:0为不添加秘籍。可输秘籍名(如:NanGongYiCe)	Tip: 0 means no cheats are added. You can enter the name of the cheat sheet (such as: NanGongYiCe)
+提示:0为不添加符咒。可输符咒名(如:Spell_MoveSpeed1)	Tips: 0 means not adding spells. Can lose spell name (e.g. Spell_MoveSpeed1)
+提示:添加法宝需先勾选使用模板再修改类型:15.法宝 16.秘宝 1-14.其他	Tip: To add a magic weapon, you must first check the use template and then modify the type: 15. Magic weapon 16. Secret treasure 1-14. Other
+可用!	is available!
+获取空位置成功!	Get empty position successfully!
+获取空位置失败!	Failed to obtain empty position!
+选中物品成功!	The selected item is successful!
+添加物品成功!	Successfully added items!
+添加物品失败!可能是坐标处有物品。	Failed to add item! There may be items at the coordinates.
+显示功法列表成功!	shows the list of exercises successfully!
+显示秘籍列表成功!	successfully displays the list of cheats!
+显示符咒列表成功!	Successfully display the spell list!
+添加傀儡成功!	Add puppet successfully!
+修改列表成功!	successfully modified the list!
+查看基础属性列表成功!	Check the basic attribute list successfully!
+搜索成功!	search successfully!
+搜索失败!	search failed!
+全部物品!	all items!
+确认列表成功!	Confirm that the list is successful!
+输入的X值溢出!	overflows!
+输入的Y值溢出!	overflows!
+载入物品名称失败!	failed to load item name!
+载入功法数据成功!	successfully loaded the exercise data!
+载入秘籍数据成功!	Successfully loaded cheats data!
+载入符咒数据成功!	Successfully loaded spell data!
+全部物品	all items
+符咒	spell
+查找的物品	Find items
+查找的结果	search result
+选择的物品	selected items
+列表	list
+建筑管理	Building Management
+建筑编号	Building Number
+自动选中	is automatically selected
+禁止改变	is forbidden to change
+属性编号	property number
+属性	properties
+修改列表	modification list
+确认列表	Confirmation list
+忽略墙	ignore wall
+物品通灵	Item channeling
+万物通灵	All things psychic
+造化塑体	zaohua nature shaping
+通灵塑体	psychic shaping
+快捷操作	shortcut operation
+修复建筑	Repair the building
+移除建筑	Remove building
+改变归属	Change ownership
+建筑名	Building name
+当前列表	current list
+解锁!	unlock!
+解锁全部!	Unlock all!
+全部建筑	All Buildings
+当前选择的建筑	The currently selected building
+当前选择的属性	currently selected attributes
+更新物品成功!	Successfully updated the item!
+选中建筑成功!	The selected building is successful!
+修改列表成功!	Modify the list successfully!
+查看基础属性列表成功!	View the list of basic properties successfully!
+确认列表成功!	Confirm that the list is successful!
+修复搜索列表所有的建筑成功!	Repair all the buildings in the search list successfully!
+修复搜索列表所有的建筑失败!	Repair all the buildings in the search list failed!
+修复全部列表所有的建筑成功!	Successfully repaired all the buildings in the list!
+修复全部列表所有的建筑失败!	Repair all the buildings in the list failed!
+移除搜索列表所有的建筑成功!	Successfully removed all the buildings in the search list!
+移除搜索列表所有的建筑失败!	Failed to remove all the buildings in the search list!
+移除全部列表所有的建筑成功!	Successfully removed all the buildings in the list!
+移除全部列表所有的建筑失败!	Failed to remove all the buildings in the list!
+改变搜索列表的所有的建筑归属成功!	Successfully changed the ownership of all the buildings in the search list!
+改变搜索列表的所有的建筑归属失败!	Failed to change the ownership of all buildings in the search list!
+改变全部列表的所有的建筑归属成功!	Successfully changed the ownership of all the buildings in the list!
+改变全部列表的所有的建筑归属失败!	Failed to change the ownership of all the buildings in the list!
+解锁建筑成功!	Successfully unlocked the building!
+解锁建筑失败!	Failed to unlock the building!
+解锁建筑成功数--	Number of successful unlocking buildings--
+显示建筑成功!	shows that the building is successful!
+通灵塑体成功!	The psychic shaping is successful!
+通灵塑体失败!	Psychic shaping failed!
+通灵成功!	Successfully channeled!
+通灵失败!	Psychic failure!
+塑体成功!	Body shaping success!
+塑体失败!	Body shaping failed!
+加载全部建筑失败!	Failed to load all buildings!
+当前地图无建筑!	There are no buildings on the current map!
+建筑列表	Building List
+建筑属性	Building Properties
+对列表的值进行修改(需要点“确认列表”才能成功修改数据)	modify the value of the list (you need to click "confirm list" to successfully modify the data)
+按列表的值对游戏数据进行逐项修改	Modify the game data item by item according to the value of the list
+通灵塑体=万物通灵+造化塑体	psychic plastic body = all things psychic + creation plastic body
+召唤界面	Call interface
+召唤Boss	Summon Boss
+名称	name
+召唤!	call!
+召唤的坐标	Summoned coordinates
+成功召唤---	successfully summoned---
+种族	Race
+刷新	refresh
+简单使用	Simple to use
+修改	modification
+移除	remove
+添加	add
+清空	clear
+快捷按钮	shortcut button
+辅助线	auxiliary line
+游戏倍速	​​game speed
+获取暂停中...(按"P"键继续)	Get paused... (press "P" key to continue)
+当前NPC	Current NPC
+当前物品	current item
+当前建筑	current building
+当前植物	current plant
+当前坐标	current coordinates
+当前Key	Current Key
+自动获取中...(按"P"键暂停)	is getting automatically... (press "P" key to pause)
+成功!	success!
+失败!	failed!
+已开启。将会自动添加快捷按钮！	is turned on. Shortcut buttons will be added automatically!
+已关闭！	is closed!
+已开启辅助线！	Auxiliary line has been opened!
+已关闭辅助线！	Auxiliary line has been closed!
+已开启倍数按钮！	The multiple button is turned on!
+已关闭倍数按钮！	The multiple button is turned off!
+修改该人物数据	modify the character data
+修改该物品数据	Modify the item data
+修改该植物数据	Modify the plant data
+修改该建筑数据	modify the building data
+事件添加	Event added
+添加事件	Add event
+事件编号	Event ID
+全部事件	all events
+NPC编号	NPC Number
+选择	selection
+MEN	MEN
+NPC	NPC
+当前选择的NPC	currently selected NPC
+成功增加事件	successfully added events
+增加随机故事成功!	Added random stories success!
+查看全部事件成功!	View all events successful!
+查看全部选择成功!	View all selection success!
+选择NPC失败!	NPC selection failed!
+无编号!	No number!
+编号溢出!	number overflow!
+选择NPC成功!	Successfully selected NPC!
+刷新人物列表成功!	Successfully refreshed the character list!
+刷新NPC列表成功!	Successfully refreshed the NPC list!
+显示秘闻失败!	failed to display secrets!
+人物列表	Character List
+NPC列表	NPC list
+【ID】	【ID】
+【名字】	【Name】
+【描述】	【Description】
+【种类】	【Kind】
+【解锁等级】	【Unlock Level】
+【等级】	【Level】
+【类名】	【Type Name】
+标志修改	Flag modification
+世界标志修改	World flag modification
+请输入后点击查询按钮	Please enter and click the query button
+查询	query
+WorldFlag	WorldFlag
+修改	modification
+Value	Value
+刷新列表	refresh the list
+查找WorldFlag	Find WorldFlag
+你还没有输入待查找的值!	You have not entered the value to be found!
+你还没有查询你要查找的WorldFlag!	You have not searched the WorldFlag you are looking for!
+修改WorldFlag	modify WorldFlag
+你还没有输入待修改的值!	You have not entered the value to be modified!
+更新世界标志列表成功!	Successfully updated the world flag list!
+更新世界标志列表失败!	Failed to update the world flag list!
+警告	warning
+正在搜索世界Flag	is searching the world Flag
+正在设置世界Flag	is setting the world flag
+Flag	Flag
+Value	Value
+标志列表	Flag list
+江湖NPC管理	Jianghu NPC management
+编号	Number
+拷贝数据	Copy data
+基础属性	basic properties
+讨厌物品	hate items
+喜爱物品	favorite items
+已知NPC	Known NPC
+全部NPC	all NPCs
+行商操作	Trader operations
+ID	ID
+参数	parameters
+创建行商	creates a trader
+刷新列表	Refresh the list
+修改列表	change list
+确认列表	Confirmation list
+快捷操作	shortcut operation
+清空好感	Clear Friendship
+拉满好感	Full of good impressions
+解锁信息	unlock information
+打开心防	Open heart defense
+关闭心防	Turn off heart defense
+清除警惕	Clear alert
+杀死NPC	Kill NPC
+复活NPC	Resurrect NPC
+召唤NPC	Summon NPC
+线索解锁	clue unlock
+隐秘解锁	secret unlock
+清理NPC	Clean up NPC
+深度清理	deep cleanup
+执行!	execute!
+显示基础属性!	shows basic attributes!
+显示讨厌物品!	shows annoying items!
+显示喜欢物品!	Show favorite items!
+已知的江湖NPC刷新成功!	The known Jianghu NPCs are refreshed successfully!
+全部的江湖NPC刷新成功!	All Jianghu NPCs have been refreshed successfully!
+江湖NPC召回成功!	Jianghu NPC recalled successfully!
+江湖NPC召回失败!	Jianghu NPC recall failed!
+江湖NPC送走成功!	Jianghu NPC sent away successfully!
+江湖NPC送走失败!	Jianghu NPC delivery failed!
+杀死江湖NPC成功!	Successfully killed Jianghu NPC!
+杀死江湖NPC失败!	Failed to kill Jianghu NPC!
+尝试复活江湖NPC成功!	Successfully tried to resurrect Jianghu NPC!
+解锁江湖NPC信息成功!	Successfully unlocked Jianghu NPC information!
+尝试移除死亡的江湖NPC!	Try to remove dead Jianghu NPC!
+清理执行完毕!	Cleanup and execution completed!
+尝试移除死亡的江湖NPC，移除隐藏的NPC!	Try to remove dead Jianghu NPC, remove hidden NPC!
+深度清理执行完毕!	Deep cleanup is completed!
+解锁隐秘数--	unlock secret number--
+动态库加载失败导致解锁隐秘失败!	dynamic library loading failed, resulting in failure to unlock secret!
+动态库中函数运行失败导致解锁隐秘失败!	dynamic library fails to run, causing the secret to unlock!
+解锁线索数--	Number of unlocked clues--
+动态库加载失败导致解锁线索失败!	dynamic library loading failed, resulting in failure to unlock clues!
+动态库中函数运行失败导致解锁线索失败!	dynamic library fails to run, causing the unlocking clue to fail!
+拉满江湖NPC好感成功!	Successfully pulled all NPCs in Jianghu!
+清空江湖NPC好感成功!	Successfully cleared the NPCs of Jianghu!
+江湖NPC打开心防成功!	Jianghu NPC successfully opened the heart defense!
+江湖NPC关闭心防成功!	Jianghu NPC closed heart defense successfully!
+江湖NPC清除警惕成功!	Jianghu NPC cleared vigilant successfully!
+NPC大能刷新成功!	NPC can refresh successfully!
+添加行商成功!	Successfully added business!
+刷新行商信息成功!	Successfully refreshing business information!
+改变列表成功!	successfully changed the list!
+改变列表失败!	Failed to change the list!
+确认列表成功!	Confirm the list is successful!
+确认列表失败!	Confirmation list failed!
+拷贝数据成功!	Copy data successfully!
+行商信息	Trade Information
+人物列表	Character List
+基础属性	basic attributes
+喜欢物品	Like Item
+讨厌物品	Dislikes
+喜欢的物品	favorite items
+讨厌的物品	Annoying Items
+人物召唤界面	Character Summoning Interface
+加入者设置	Joiner settings
+种族	Race
+数量	Quantity
+等级	Level
+召唤	call
+敌人设置	Enemy settings
+贫富	Rich and Poor
+路人设置	passerby settings
+门派	School
+降临者	Adventer
+停留时间	Stay time
+灵宠	Spirit Pet
+轮回者	Samsara
+编号	Number
+重载	overload
+召唤加入者	Summon the joiner
+召唤敌人	Summon the enemy
+召唤路人	Summon passersby
+召唤降临者	Summon Adventers
+召唤灵宠	Summon a pet
+召唤轮回者	Summon Samsara
+召唤轮回者失败!	Failed to summon Samsara!
+重新载入该模块成功!	Reload the module successfully!
+获取种族列表成功!(来自函数)Get RaceList true!(from Func)	Get race list success! (from function) Get RaceList true! (from Func)
+咸鱼中	Salted fish
+种族	Race
+轮回者列表	Reincarnation List
+男	male
+女	female
+岁	years old
+区域修改	Area modification
+全部区域	all areas
+区域编号	area number
+选择	select
+显示区域	display area
+物品查找	Item Search
+更新数据	update data
+静态查找	static search
+动态查找	dynamic search
+拷贝数据	Copy data
+填充方案	filling scheme
+填充植物	fill plants
+填充	fill
+全部植物	all plants
+填充建筑	fill the building
+全部建材	all building materials
+全部建筑	All Buildings
+修改地形	modify the terrain
+修改	modification
+全部地形	all terrains
+移除地板	remove the floor
+修改灵气	modify aura
+自定义区域	custom area
+区域左下点	area bottom left point
+选中全图	select the whole map
+区域右上点	area upper right point
+使用区域	use area
+快捷操作	shortcut operation
+移除该区域	remove the area
+和平该区域	Peace the area
+清空该区域	clear the area
+移除物品	remove items
+注意:更新数据可能需要几十秒！	Note: It may take tens of seconds to update the data!
+当前选择的区域	The currently selected area
+选中全图成功!	Select the whole picture successfully!
+选中全图失败!	Failed to select the whole image!
+使用坐标圈定的区域!	Use coordinates to circle the area!
+使用选定的区域!	Use the selected area!
+拷贝成功!	successfully copied!
+拷贝失败!	copy failed!
+查找完毕!	search completed!
+和平成功!	Peaceful success!
+清空成功!	cleared successfully!
+显示全部建筑成功!	shows all the buildings are successful!
+显示全部植物成功!	displays all plants successfully!
+显示全部地形成功!	Successfully display all terrains!
+填充成功!	filled successfully!
+修改地形成功!	Successfully modified the terrain!
+修改灵气成功!	Modified Aura successfully!
+移除成功!	removed successfully!
+显示全部区域成功!	Display all areas successfully!
+显示全部建材成功!	Display all building materials successfully!
+选择成功!	selected successfully!
+选择失败!	selection failed!
+更新数据成功!	updated data successfully!
+静态数据查找成功!	static data search successfully!
+动态查找成功!	dynamic search succeeded!
+修改成功!	modified successfully!
+区域列表	area list
+物品列表	Item List
+选择的建材不可用!	The selected building materials are not available!
+选择的建材	selected building materials
+地图修改	Map modification
+快捷操作	shortcut operation
+开图	open map
+除尘	dust removal
+高级查找	advanced search
+查找NPC	Find NPC
+NPC列表	NPC list
+查找Item	Find Item
+Item列表	Item list
+查找Plant	Find Plant
+Plant列表	Plant list
+查找Building	Find Building
+Building列表	Building list
+查找Space	Find Space
+Space列表	Space list
+查找CMD	Find CMD
+CMD列表	CMD list
+区域管理	area management
+进入	enter
+起始位置	start position
+终止位置	end position
+移除	remove
+全部移除	remove all
+单个移除	single removal
+刷新	refresh
+粘贴数据	Paste data
+地图属性	map attributes
+类型	type
+属性值	property value
+修改列表	modify list
+确认列表	Confirmation list
+刷新列表	refresh the list
+全图应用	full map application
+粘贴数据成功!	Paste data successfully!
+开图成功!	Map opened successfully!
+清除灰尘成功!	successfully cleared the dust!
+搜寻成功!	search successfully!
+显示成功!	is displayed successfully!
+刷新列表成功!	Refresh the list successfully!
+修改列表成功!	successfully modified the list!
+确认列表成功!	Confirm the list is successful!
+全图应用成功!	full map application successfully!
+移除成功!	removed successfully!
+失败!	failed!
+全部移除成功!	all removed successfully!
+单个移除成功	single removed successfully
+区域管理!	area management!
+类型	type
+外部数据列表	external data list
+数据列表	data list
+数量超过2200，已停止!	exceeds 2200 and has been stopped!
+你可能还没有显示列表!	You may not display the list yet!
+属性	attribute
+天气添加	Weather add
+天气设置	Weather setting
+天气名	Weather name
+添加	add
+移除全部	remove all
+增加天气	Add weather
+移除全部天气成功!	Remove all weather successfully!
+天气种类	Weather Type
+时间修改	Time modification
+注意:随意的修改天数可能导致事件不触发。	Note: Changing the number of days at will may cause the event not to be triggered.
+天数	days
+修改	modification
+小时	hours
+季节修改	season modification
+春季	Spring
+夏季	Summer
+秋季	Fall
+冬季	Winter
+游戏速度	Game speed
+当前	Current
+当前倍速---	Current speed---
+修改当前天数为	Modify the current number of days to
+修改当前时间为	Modify the current time as
+修改到春季	modified to spring
+修改到夏季	modified to summer
+修改到秋季	modified to fall
+修改到冬季	modified to winter
+物品模块	Item Module
+风水模块	Feng Shui Module
+当前模块	current module
+刷新列表	refresh the list
+移除该项	remove this item
+ID	ID
+值	value
+修改列表	modification list
+确定列表	Confirm the list
+装备模块添加:(技能型)	equipment module added: (skill type)
+类型	Type
+等级	Level
+爱好	Hobbies
+添加模块	add module
+所有类型	all types
+装备模块添加:(平常型)	equipment module added: (normal type)
+名字	Name
+标志	logo
+词条	entry
+所有词条	all entries
+所有标志	all flags
+AddP	AddP
+AddV	AddV
+BaddP	BaddP
+BaddV	BaddV
+词条ID	Entry ID
+词条名	Entry name
+效果	effect
+移除词条	remove entry
+添加词条	Add entry
+秘宝模块	Secret Treasure Module
+移除模块	remove module
+秘宝模块添加:(平常型)	Secret Treasure Module added: (normal type)
+nParam1	nParam1
+nParam2	nParam2
+fParam1	fParam1
+fParam2	fParam2
+sParam1	sParam1
+sParam2	sParam2
+修改列表成功!	successfully modified the list!
+确认列表成功!	Confirm that the list is successful!
+刷新装备模块列表成功!	Successfully refreshed the equipment module list!
+刷新装备模块列表失败!	Failed to refresh the equipment module list!
+移除该条属性成功!	successfully removed the attribute!
+移除该条属性失败!	Failed to remove this attribute!
+添加装备技能模块成功!	Added equipment skill module successfully!
+添加装备技能模块失败!	Failed to add equipment skill module!
+查看所有技能类型成功!	View all skill types success!
+查看所有词条成功!	View all entries successfully!
+查看所有标志成功!	View all signs success!
+添加装备平常模块成功!	Successfully added equipment normal module!
+添加模块成功!	Module added successfully!
+添加模块失败,该模块只能有一个!	failed to add module, there can only be one module!
+刷新列表成功!	Refresh the list successfully!
+刷新列表失败!	Failed to refresh the list!
+移除词条成功!	Successfully removed entry!
+移除词条失败!	Failed to remove entry!
+查看所有词条成功!	View all entries successfully!
+刷新词条列表成功!	Refresh the entry list successfully!
+刷新词条列表失败!	Failed to refresh the entry list!
+添加词条成功!	Added entry successfully!
+添加词条失败!	Failed to add entry!
+刷新秘宝模块列表成功!	Successfully refreshed the list of secret treasure modules!
+刷新秘宝模块列表失败!	Failed to refresh the secret treasure module list!
+移除秘宝模块成功!	The secret treasure module is successfully removed!
+移除秘宝模块失败!	Failed to remove the secret treasure module!
+添加秘宝模块成功!	Added the secret treasure module successfully!
+添加秘宝模块失败!	Failed to add secret treasure module!
+显示所有秘宝类型成功!	shows all the secret treasure types successfully!
+秘宝模块	Secret Treasure Module
+秘宝词条属性	Secret Treasure Entry Attribute
+风水属性	Feng Shui attributes
+未知	unknown
+装备模块	Equipment Module
+模块属性	Module Properties
+当前选择的Thing	Thing currently selected
+词条列表	Entry List
+词条名:ModifierName	Entry name: ModifierName
+词条效果:ModifierScale	entry effect: ModifierScale
+模块名字列表	Module name list
+物品管理	Item Management
+“重画”可能会造成置物台物品贴图错误!	"Redrawing" may cause incorrect textures of items on the shelf!
+Thing编号	Thing number
+当前选择的物品	currently selected item
+选择	selection
+自动选中	is automatically selected
+查看Xml	View Xml
+模糊搜索	fuzzy search
+当前选择的属性	currently selected attribute
+属性编号	Property Number
+属性	properties
+修改列表	modification list
+确认列表	confirmation list
+物品绑定	Item binding
+ID	ID
+确认绑定	Confirm binding
+全部人物	All characters
+全部角色	all roles
+蛋管理	Egg management
+孵化/受精	Incubation/Fertilization
+修复物品	Repair items
+移除物品	Remove items
+全部重画	Redraw all
+取消禁用	Undisable
+全部禁用	Disable all
+基础属性	basic properties
+法宝属性	magic weapon attribute
+模块属性	module attributes
+对列表的值进行修改(需要点“确认列表”才能修改数据)	modify the value of the list (you need to click "confirm list" to modify the data)
+按列表的值对游戏数据进行逐项修改	Modify the game data item by item according to the value of the list
+可改变物品归属，可进行体修的精华绑定	can change the belongings of items, and can be bound to the essence of physical repair
+显示全部的NPC	Show all NPCs
+显示全部的人物	Show all characters
+可对蛋进行智能受精/孵化	can intelligently fertilize/incubate eggs
+种族不可用!	race is not available!
+物品不可用!	item is not available!
+孵化成功!	successfully hatched!
+受精成功!	Successfully fertilized!
+未知错误!	unknown error!
+物品绑定角色成功!	The item binds the role successfully!
+物品绑定角色失败!	Item binding role failed!
+显示全部人物!	Show all characters!
+显示全部角色!	Show all characters!
+更新物品成功!	Update item successfully!
+选中物品成功!	The selected item is successful!
+显示基础属性成功!	shows the basic attributes successfully!
+显示法宝属性成功!	Successfully display the magic weapon attributes!
+不是法宝或异常!如果是胚胎，则激活该胚胎!	is not a magic weapon or abnormality! If it is an embryo, activate the embryo!
+修改列表成功!	successfully modified the list!
+查看基础属性列表成功!	Check the basic attribute list successfully!
+搜索成功!	search successfully!
+搜索失败!	search failed!
+确认物品法宝属性列表成功!	Confirm the item magic weapon attribute list is successful!
+确认物品基础属性列表成功!	Confirm the item's basic attribute list is successful!
+修复搜索列表所有的物品成功!	Successfully repaired all items in the search list!
+修复搜索列表所有的物品失败!	Repair all items in the search list failed!
+修复全部列表所有的物品成功!	Successfully repaired all items in all lists!
+修复全部列表所有的物品失败!	Failed to repair all items in all lists!
+移除搜索列表所有的物品成功!	Successfully remove all items in the search list!
+移除搜索列表所有的物品失败!	Failed to remove all items in the search list!
+移除全部列表所有的物品成功!	Successfully remove all items in all lists!
+移除全部列表所有的物品失败!	Failed to remove all items in all lists!
+重画搜索列表的所有的物品成功!	Successfully redraw all items in the search list!
+重画搜索列表的所有的物品失败!	Failed to redraw all items in the search list!
+重画全部列表的所有的物品成功!	Successfully redraw all items in all lists!
+重画全部列表的所有的物品失败!	Failed to redraw all items in all lists!
+取消禁用搜索列表的所有的物品成功!	Successfully cancel all items in the search list forbidden!
+取消禁用搜索列表的所有的物品失败!	Failed to cancel all items in the disabled search list!
+取消禁用全部列表的所有的物品成功!	Successfully unbanned all items in all lists!
+取消禁用全部列表的所有的物品失败!	Failed to unban all items in all lists!
+禁用搜索列表的所有的物品成功!	Disable all items in the search list successfully!
+禁用搜索列表的所有的物品失败!	Failed to disable all items in the search list!
+禁用全部列表的所有的物品成功!	Disable all items in all lists successfully!
+禁用全部列表的所有的物品失败!	Failed to disable all items in all lists!
+改变搜索列表的所有的物品归属成功!	Successfully changed the ownership of all items in the search list!
+改变搜索列表的所有的物品归属失败!	Failed to change the ownership of all items in the search list!
+改变全部列表的所有的物品归属成功!	Successfully changed the ownership of all items in all lists!
+改变全部列表的所有的物品归属失败!	Failed to change the ownership of all items in all lists!
+当前无选中物品!	There are currently no selected items!
+通灵塑体成功!	psychic shaping success!
+通灵塑体失败!	Psychic shaping failed!
+通灵成功!	Channeling successfully!
+通灵失败!	Psychic failure!
+塑体成功!	Body shaping success!
+塑体失败!	Body shaping failed!
+人物列表	Character list
+NPC列表	NPC list
+地图无物品	No items on the map
+物品列表	Item List
+物品基础属性	Item basic attributes
+物品法宝属性	Item Magic Attributes
+门派管理--堂	School Management--Tang
+门派编号	School Number
+当前选择的分堂	currently selected branch
+选择	selection
+当前选择的属性	currently selected attribute
+属性编号	property number
+属性	attributes
+修改列表	modify list
+确认列表	Confirm list
+人员管理	Personnel Management
+移除该人	remove this person
+添加NPC	Add NPC
+人员列表	Personnel List
+分堂	Branch
+NPC	NPC
+MEN	MEN
+清风堂	Qingfengtang
+编号为空,修改失败!	number is empty, modification failed!
+编号溢出,修改失败!	number overflow, modification failed!
+成功选择分堂	Successfully selected branch
+修改列表数据成功!	Successfully modify the list data!
+修改数据成功!	Modify data successfully!
+显示所有分堂成功!	shows that all splits are successful!
+显示所有NPC成功!	shows all NPCs successfully!
+显示所有人物成功!	Show all characters success!
+显示分堂所有人物成功!	Show all characters in the branch successfully!
+该人移出分堂!	The person moved out of the branch!
+该人加入分堂!	This person has joined the branch!
+分堂人物列表--ID	List of branch people--ID
+人物列表--ID	Character List--ID
+堂列表	class list
+当前无分堂!	currently has no branch!
+堂属性	class attributes
+门派管理	School Management
+当前选择的门派	currently selected martial art
+门派编号	School Number
+我的门派	My School
+选择	selection
+全部门派	All Departments
+删除数据	delete data
+当前选择的属性	currently selected attribute
+属性编号	attribute number
+属性	attributes
+修改列表	modify list
+确认列表	Confirm list
+更多管理	More management
+堂管理	Church Management
+进入堂管理	Enter the class management
+查看我的门派	View my martial arts
+查看全部门派成功!	View all martial arts success!
+编号为空,修改失败!	number is empty, modification failed!
+编号溢出,修改失败!	number overflow, modification failed!
+成功选择门派	Successfully selected martial arts
+修改列表数据成功!	Successfully modify the list data!
+修改数据成功!	Modify data successfully!
+不能删除该门派!	cannot delete the school!
+尝试删除该门派数据!	Attempt to delete the martial art data!
+删除该数据成功!	Delete the data successfully!
+删除该数据失败!	Failed to delete the data!
+显示全部门派成功!	shows all martial arts success!
+显示全部门派失败!	Show all martial arts failed!
+基础属性	basic attributes
+门派属性-	School attributes-
+门派列表	Clan list
+画符管理	Painting character management
+未知符咒	unknown spell
+修改品质	modify quality
+全部修改	modify all
+单项移除	single item removed
+全部移除	remove all
+刷新列表	refresh the list
+品质	quality
+单项添加	single item add
+全部添加	add all
+全部符咒	all spells
+修改成功	modified successfully
+成功修改数	successfully modified number
+总数	Total
+刷新快速画符列表成功!	Successfully refreshed the quick drawing symbol list!
+刷新全部符咒列表成功!	Successfully refreshed the list of all spells!
+清空快速画符列表成功!	Successfully cleared the quick drawing symbol list!
+清空快速画符列表失败!	Failed to clear the quick drawing list!
+单项移除成功!	single item removed successfully!
+单项移除失败!	single item removal failed!
+单项添加成功!	single item added successfully!
+单项添加失败!	single item addition failed!
+成功添加数	successfully added number
+【名字】	【Name】
+【描述】	【Description】
+【真名】	【real name】
+【模板】	【Template】
+【解锁】	【Unlock】
+【五维】	【Five Dimensions】
+【技能】	【Skills】
+【词条】	【entry】
+[名字]	[Name]
+[等级]	[Level]
+[上限]	[upper limit]
+[经验]	[Experience]
+[类型]	[Type]
+[附加值V]	[Additional Value V]
+[附加值P]	[Additional value P]
+[基础值V]	[base value V]
+[基础值P]	[base value P]
+全部符咒列表	List of all spells
+快速画符列表	Quick Painter List
+植物管理	Plant Management
+植物编号	Plant Number
+当前选择的植物	The currently selected plant
+禁止改变	is forbidden to change
+忽略草	ignore grass
+忽略石块	ignore stones
+修复植物	Plant restoration
+移除植物	Remove plants
+改变归属	Change ownership
+选中植物成功!	Successfully selected plants!
+修复搜索列表所有的植物成功!	Successfully repaired all plants in the search list!
+修复搜索列表所有的植物失败!	Repair all plants in the search list failed!
+修复全部列表所有的植物成功!	Successfully repaired all plants in all lists!
+修复全部列表所有的植物失败!	Failed to repair all plants in all lists!
+移除搜索列表所有的植物成功!	Successfully removed all plants in the search list!
+移除搜索列表所有的植物失败!	Failed to remove all plants in the search list!
+移除全部列表所有的植物成功!	Successfully remove all plants in all lists!
+移除全部列表所有的植物失败!	Failed to remove all plants in all lists!
+改变搜索列表的所有的植物归属成功!	Successfully changed the ownership of all plants in the search list!
+改变搜索列表的所有的植物归属失败!	Failed to change the ownership of all plants in the search list!
+改变全部列表的所有的植物归属成功!	Successfully changed the ownership of all plants in the entire list!
+改变全部列表的所有的植物归属失败!	Failed to change the ownership of all plants in the entire list!
+操作搜索列表所有的植物成功!	operation search list all plants successfully!
+操作搜索列表所有的植物失败!	operation search list all plants failed!
+操作全部列表所有的植物成功!	Successfully operate all plants in all lists!
+操作全部列表所有的植物失败!	Failed to operate all plants in all lists!
+地图无植物	Map without plants
+更新植物列表成功!	Successfully updated the plant list!
+总数	Total
+植物列表	Plant list
+无植物属性	No plant attributes
+植物属性	Plant attributes
+地点管理	Place Management
+地点解锁	Location unlock
+地点	Location
+影响值修改	influence value modification
+影响值	Affected value
+地区修改	area modification
+成功解锁数	Number of successful unlocks
+全部解锁成功!	all unlocked successfully!
+刷新地点解锁列表成功!	Refresh the location unlock list successfully!
+修改地点解锁列表失败!	Failed to modify the location unlock list!
+修改失败!	modification failed!
+确认列表失败!	Confirmation list failed!
+修改列表成功!	successfully modified the list!
+修改列表失败!	failed to modify the list!
+刷新列表成功!	Refresh the list successfully!
+刷新列表失败!	Failed to refresh the list!
+属性列表	attribute list
+地区列表	area list
+地点解锁列表	Location unlock list
+杂项修改	Miscellaneous Modifications
+快速工作	Quick Work
+快速建造	Quick Build
+禁止发生事件	prohibits the occurrence of events
+关闭物品可燃	Close the item is combustible
+关闭人物需求	close character demand
+关闭昼夜交替	Turn off day and night alternation
+关闭自动存档	closes auto save
+显示所有Buff	show all Buff
+KnowEveryGod	KnowEveryGod
+全部单位无敌	All units are invincible
+关闭地图迷雾	Close the map fog
+灵气动态效果显示	Aura dynamic effect display
+允许工作“放孔明灯”	allows to work "Kong Ming Lantern"
+物品灵气范围9	Item Aura Range 9
+强制真仙模式	Force ZhenXian mode
+堆叠上限999	Stack limit 999
+建筑耐久999999	Building durability 999999
+美观999	Beautiful 999
+物品聚灵999	Item Gathering 999
+切换成功!	switch successfully!
+已开启。重启存档有效!	is turned on. Restarting the archive works!
+已关闭。重启存档有效!	is closed. Restarting the archive works!
+其他MOD	Other MOD
+地图助手	map assistant
+杂项助手	Miscellaneous assistants
+进入	enter
+绿色可用，红色不可用!	Green is available, red is not available!
+NPC更多管理	NPC more management
+称号管理	title management
+称号编号	Title ID
+名称	name
+简介	Introduction
+等级	Level
+类型	type
+参数	parameters
+添加称号	Add title
+移除称号	Remove title
+更新列表	update list
+需求管理	Demand Management
+需求编号	Demand ID
+值	value
+更新列表	update list
+修改数值	modify value
+需求拉满	Full demand
+模块移除	module removed
+工作管理	work management
+工作编号	Job ID
+更新列表	update list
+开始工作	starts to work
+结束工作	finishes the job
+得到命令	get command
+寻找工作	Find a job
+遍历工作	traversal work
+关系管理	relationship management
+移除关系	remove relationship
+全部移除	remove all
+现有关系	existing relationship
+所有关系	all relations
+移除该项	remove this item
+断绝联系	disconnected
+全部NPC	all NPCs
+添加关系	Add relation
+标志管理	logo management
+标志ID	Logo ID
+移除标志	remove flag
+添加标志	Add flag
+全部标志	all flags
+当前选择的称号	The currently selected title
+当前选择的需求	currently selected requirements
+当前选择的命令	The currently selected command
+当前选择的工作	The currently selected job
+当前关系	current relationship
+当前NPC	Current NPC
+NPC标志列表	NPC flag list
+标志列表	flag list
+全部关系列表	All relations list
+NPC列表	NPC list
+相关人员	related personnel
+关系列表	Relationship List
+地图工作列表	Map job list
+工作列表	job list
+命令列表	Command List
+需求列表	Requirements list
+称号列表	Title list
+更新成功!	updated successfully!
+需求拉满成功!	The demand is fully satisfied!
+开始工作成功!	started to work successfully!
+开始工作失败!	failed to start working!
+结束工作成功!	successfully finished the work!
+结束工作失败!	Failed to end the job!
+寻找工作成功!	Successful job search!
+寻找工作失败!	Failed to find a job!
+得到命令成功!	The command is successful!
+得到命令失败!	Failed to get the command!
+遍历工作成功!	The traversal work is successful!
+遍历工作失败!	traversal job failed!
+移除全部关系成功!	Successfully remove all relations!
+显示现有关系成功!	shows that the existing relationship is successful!
+移除该关系成功!	Successfully removed the relationship!
+移除该关系失败!	Failed to remove the relationship!
+移除与该人该关系成功!	Successfully remove the relationship with this person!
+移除与该人所有关系成功!	Successfully remove all relationships with this person!
+显示所有NPC成功!	Show all NPCs successfully!
+显示所有关系成功!	Show all relationships are successful!
+添加关系成功!	Successfully added relationship!
+显示该NPC全部标志!	Display all the flags of this NPC!
+显示全部标志!	Show all the signs!
+移除标志成功!	Successfully remove the flag!
+移除标志失败!	Failed to remove the flag!
+添加标志成功!	Successfully added flag!
+添加标志失败!	Failed to add flag!
+清风牌	Qingfeng Brand
+清风谷专属铭牌	Qingfeng Valley exclusive nameplate
+NPC更多管理	NPC more management
+超级部件	Super part
+超脱规则	Beyond Rule
+ID	ID
+添加部位	Add part
+移除部位	removal part
+所有部位	all parts
+淬炼之法	Method of tempering
+添加方法	Adding method
+移除方法	removal method
+所有方法	All methods
+姿态	Pose
+添加姿态	Add pose
+移除姿态	Remove pose
+所有姿态	all poses
+词条管理	Entry management
+添加词条	Add entry
+移除词条	Remove entry
+所有词条	all entries
+个数	number
+确认修改	Confirm modification
+全部满级	Full level
+清空词条	Clear entry
+清空精华	Empty essence
+思绪管理	Thought management
+添加碎片	Add fragment
+添加思绪	Add thoughts
+所有思绪	All thoughts
+清空碎片	Empty the fragment
+清空思绪	Clear your thoughts
+完成思考	Complete thinking
+允许你添加不属于该角色种族的秘体![color=#BF1010]添加这类秘体时,存档大概率损坏!!![color]	allows you to add secret bodies that do not belong to the character's race! [color=#BF1010] When adding such secret bodies, the archive will be damaged!!! [color]
+已关闭该功能!	has turned off this feature!
+显示人物超级部件成功!	shows the character super widget successfully!
+显示人物超级部件失败!	failed to display character super widget!
+显示所有超级部件成功!	shows all super parts successfully!
+显示所有超级部件失败!	failed to display all super parts!
+添加超级部件成功!	The super part is successfully added!
+添加超级部件失败!	Failed to add super widget!
+移除超级部件成功!	Successfully removed the super part!
+移除超级部件失败!	Failed to remove super part!
+修改列表成功!	Successfully modify the list!
+修改列表失败!	Failed to modify the list!
+确认列表成功!	Confirm the list is successful!
+确认列表失败!	Confirmation list failed!
+显示人物淬体之法列表成功!	Successfully display the list of character tempering methods!
+显示人物淬体之法列表失败!	Failed to display the list of character tempering methods!
+显示所有淬体之法列表成功!	The list of all quenching methods is displayed successfully!
+显示所有淬体之法列表失败!	Failed to display the list of all quenching methods!
+添加淬体之法成功!	Successfully added the body quenching method!
+添加淬体之法失败!	The method of adding body quenching failed!
+移除淬体之法成功!	The method of removing the body quenching is successful!
+移除淬体之法失败!	The method of removing the body quenching failed!
+显示人物姿态列表成功!	Successfully display the character pose list!
+显示人物姿态列表失败!	Failed to display the character pose list!
+显示所有姿态列表成功!	Successfully display the list of all poses!
+显示所有姿态列表失败!	Failed to display the list of all poses!
+添加姿态成功!	Successfully added gesture!
+添加姿态失败!	Failed to add gesture!
+移除姿态成功!	Successfully removed the gesture!
+移除姿态失败!	Failed to remove gesture!
+显示全部淬体词条成功!	Successfully display all quenched entries!
+显示全部淬体词条失败!	Failed to display all quenched entries!
+显示NPC淬体词条列表成功!	Successfully display the list of NPC quenching entries!
+显示NPC淬体词条列表失败!	Failed to display the list of NPC quenching entries!
+移除淬体词条列表成功!	Successfully removed the tempered entry list!
+移除淬体词条列表失败!	Failed to remove the tempered entry list!
+修改成功!	modified successfully!
+修改失败!	modification failed!
+添加成功!	added successfully!
+添加失败!	failed to add!
+已修改词条数	Number of modified entries
+清空绑定的精华成功!	Successfully cleared the bound essence!
+清空绑定的精华失败!	Failed to clear the bound essence!
+已清除词条数	Number of cleared entries
+显示所有思绪碎片成功!	Show all thought fragments successfully!
+显示所有思绪碎片失败!	Failed to display all thought fragments!
+添加思绪碎片成功!	Succeeded in adding thought fragments!
+添加思绪碎片失败!	Failed to add thought fragments!
+完成现有思考成功!	Successfully completed the existing thinking!
+完成现有思考失败!	Failed to complete the existing thinking!
+添加思绪成功!	Successfully adding thoughts!
+添加思绪失败!	Failed to add thoughts!
+清空思绪碎片成功!	Successfully cleared the thought fragments!
+清空思绪碎片失败!	Failed to clear thought fragments!
+清空思绪成功!	Clear your thoughts successfully!
+清空思绪失败!	Failed to clear thoughts!
+NPC思绪列表	NPC thought list
+超级部位列表	Super part list
+NPC部位列表	NPC parts list
+部位属性列表	Part attribute list
+淬体方法列表	List of quenching methods
+NPC淬体法列表	NPC quenching method list
+姿态列表	Pose list
+NPC姿态列表	NPC pose list
+NPC部件列表	NPC parts list
+淬体词条列表	Quenched body entry list
+内门管理	internal door management
+秘籍管理	Cheats management
+秘籍编号	Cheat Code
+添加	added
+添加秘籍	add cheats
+移除秘籍	remove cheats
+更新列表	update list
+显示提示	shows a prompt
+增加道行	add road line
+全部添加	add all
+全部移除	remove all
+全部秘籍	All Cheats
+金丹	Jin Dan
+金丹灵气值	Golden Core Aura
+设置	setting
+功法	Method
+ID	ID
+境界	Realm
+全部功法	all exercises
+快捷设置	quick setting
+移除术法技能	removes spell skills
+移除符咒列表	remove spell list
+移除全部丹方	remove all Danfang
+重置功法技能	Reset exercise skills
+当前选择的秘籍	The currently selected cheats
+当前选择的称号	The currently selected title
+当前选择的工作	The currently selected job
+当前选择的功法	The currently selected method
+当前功法	Current work method
+当前无金丹	currently has no gold core
+内门管理	Internal door management
+无名氏	Anonymous
+秘籍列表	Cheats list
+全部秘籍列表	All Cheats List
+全部功法列表	List of all exercises
+显示全部功法成功!	shows all the exercises are successful!
+显示全部功法失败!	shows all the exercises failed!
+改变功法成功!	Successfully changed the technique!
+改变功法失败!	Failed to change the technique!
+显示全部秘籍成功!	Show all cheats for success!
+显示全部秘籍失败!	failed to display all cheats!
+添加全部秘籍成功!	Successfully added all cheats!
+添加全部秘籍失败!	Failed to add all cheats!
+更新秘籍列表成功!	Successfully updated the cheats list!
+更新秘籍列表失败!	failed to update the list of cheats!
+添加秘籍成功!	Successfully added cheats!
+添加秘籍失败!	Failed to add cheats!
+移除成功!	successfully removed!
+移除失败!	removal failed!
+全部移除成功!	all removed successfully!
+全部移除失败!	all removal failed!
+设置成功!	is set successfully!
+设置失败!	setting failed!
+术法技能全部移除成功!	All spell skills have been successfully removed!
+术法技能全部移除失败!	Failed to remove all spell skills!
+可画符咒全部移除成功!	All drawable spells have been successfully removed!
+可画符咒全部移除失败!	Failed to remove all drawable spells!
+丹方全部移除成功!	All Danfangs have been removed successfully!
+丹方全部移除失败!	Failed to remove all Danfang!
+执行功法技能树重置流程成功!	Successfully execute the reset process of the skill tree!
+执行功法技能树重置流程失败!	Failed to execute the reset process of the skill tree!
+搜索成功!	search successfully!
+搜索失败!	search failed!
+人物管理	Character Management
+突破瓶颈	Break through the bottleneck
+天雷轰杀	Thunder Kill
+直接击杀	direct kill
+移除NPC	Remove NPC
+全部脱光	all stripped
+移除损伤	remove damage
+再造身躯	Rebuild the body
+拯救弥留	to save the dead
+死者复生	Resurrection of the dead
+杀死劫云	Kill Jieyun
+提升阶段	upgrade stage
+执念全满	Full of obsession
+清空执念	clear obsession
+斩断执念	Cut off obsession
+招收信徒	to recruit believers
+升信仰度	increase belief
+降信仰度	Faith reduction
+信徒归零	believers to zero
+清空建筑	Clear building
+解锁建筑	Unlock Buildings
+完成愿望	completes the wish
+拉满五维	Full five-dimensional
+需求全满	Full demand
+需求全空	needs all empty
+好感全满	Full Impression
+好感归零	Friendship Zero
+好感全负	all negative
+重置关系	reset relationship
+去耐药性	to remove resistance
+清除记忆	clear memory
+变成傀儡	becomes a puppet
+变成僵尸	becomes a zombie
+变成妖兽	becomes a monster
+变成灵兽	becomes a beast
+灵兽取消	Spirit Beast cancel
+动物启智	Animal Enlightenment
+妖兽化形	Monster Beast
+允许移动	allows moving
+禁止移动	Move is prohibited
+玄牝重生	Xuan Min is reborn
+恢复道基	Restore Dowgy
+摧毁道基	Destroy Daoji
+改变位置	change position
+其他管理	Other management
+功法秘籍	Cheats
+需求关系	Demand relationship
+其他体系	other systems
+NPC编号	NPC Number
+选择	selection
+查看位置	view location
+粘贴数据	Paste data
+MEN	MEN
+NPC	NPC
+AllMF	AllMF
+AllFT	AllFT
+AllEP	AllEP
+AllMO	AllMO
+可直接突破当前瓶颈(不论修为多少，有小境界加成)	can directly break through the current bottleneck (regardless of the repair level, there is a small realm bonus)
+尝试用天雷的力量惩戒该NPC	Try to punish the NPC with the power of Thunder
+直接用无上力量击杀该NPC	Kill the NPC directly with supreme power
+移除，抹灭该NPC存在过的一切痕迹	remove, erase all traces of the NPC's existence
+卸掉所有的装备，道具	Remove all equipment and props
+移除所有的损伤，修复所有的伤势	Remove all damage and repair all injuries
+对身体部件进行再造	Recreate body parts
+可以使该NPC从弥留阶段满血复活	can resurrect the NPC from the dying stage with full blood
+通过NPC尸体来复活该NPC	Resurrect the NPC through the NPC corpse
+干掉当前的劫云	Kill the current Jieyun
+单纯的提升一个阶段(无小境界加成，不推荐使用)	is simply a step up (no small realm bonus, not recommended)
+使所有的执念显现	makes all obsessions appear
+清空所有的执念的值	Clear all obsession values
+斩断所有的执念	Cut off all obsessions
+该功能仅用于神修的招收在该地图的所有非己方的有智慧的NPC为信徒。\n默认信仰为100点	This function is only used to recruit all non-self wise NPCs on the map as believers. \nThe default belief is 100 points
+该功能仅用于神修的信徒提升信仰度。\n默认信仰度提升一成(也就是+10点)	This function is only used for believers of spiritual cultivation to increase their faith. \nThe default belief is increased by 10% (that is, +10 points)
+该功能仅用于神修的信徒降低信仰度。\n默认信仰度降低一成(也就是-10点)\n该功能会自动去除信仰度不大于0的信徒	This function is only used for religious believers to lower their faith. \nThe default belief is reduced by 10% (that is, -10 points)\nThis function will automatically remove believers with a belief not greater than 0
+该功能仅用于删除神修的所有信徒。	This function is only used to delete all believers of god cultivation.
+该功能仅用于删除神修的全部神国建筑。	This function is only used to delete all the buildings of the Kingdom of God.
+该功能仅用于解锁神修的全部神国建筑。	This function is only used to unlock all gods' kingdom buildings.
+该功能仅用于完成神修现有愿望表中的全部愿望。	This function is only used to complete all the wishes in the current wish list of the gods.
+使NPC的神识，根骨，魅力，机缘，悟性全满	Fully NPC's knowledge, roots, charm, opportunity and understanding
+该NPC的精神，饱食，口渴，精元，灵气等需求全部变成满值	The NPC's mental, fullness, thirst, essence, aura, etc. needs all become full value
+该NPC的精神，饱食，口渴，精元，灵气等需求全部变成0	The NPC's spirit, fullness, thirst, essence, aura and other needs all become 0
+使该NPC与其他人物的关系变好	makes the relationship between the NPC and other characters better
+使该NPC与其他人物的关系变为0	makes the relationship between the NPC and other characters 0
+使该NPC与其他人物的关系变差	makes the relationship between the NPC and other characters worse
+将该NPC的人物关系列表重置	Reset the character relationship list of the NPC
+清空该NPC的所有耐药性(耐药性列表)	Clear all drug resistances of the NPC (drug resistance list)
+清空该NPC的所有记忆(记忆列表)	Clear all memories of the NPC (memory list)
+使该NPC变成一具傀儡	turns the NPC into a puppet
+使该NPC变成僵尸	turns the NPC into a zombie
+使该NPC变成妖兽	turns the NPC into a monster
+使该NPC变成灵兽\n重新选中NPC才会刷新描述!!	turns the NPC into a spirit beast\nReselect the NPC to refresh the description!!
+使该NPC的灵兽数据删除\n重新选中NPC才会刷新描述!!	deletes the beast data of the NPC\nReselect the NPC to refresh the description!!
+一般用于使普通动物开启灵智	is generally used to enable ordinary animals to turn on their wisdom
+使有化形劫的妖兽直接化形	directly transforms monsters with transformation
+允许该NPC改变位置(可以理解为取消“定身”)\n重新选中NPC才会刷新描述!!	allows the NPC to change its position (can be understood as canceling the "fixed body")\nReselect the NPC to refresh the description!!
+不允许该NPC改变位置(可以理解为“定身”)\n重新选中NPC才会刷新描述!!	does not allow the NPC to change position (it can be understood as "fixed body")\nReselect the NPC to refresh the description!!
+使该NPC玄牝重生(等效于吃玄牝重生丹)	makes the NPC Xuan Mi rebirth (equivalent to eating Xuan Mi Rebirth Pill)
+恢复该NPC的道基，使其可以修炼\n重新选中NPC才会刷新描述!!	Restore the NPC's Dao Foundation so that it can be practiced\nReselect the NPC to refresh the description!!
+摧毁该NPC的道基，使其无法修炼\n重新选中NPC才会刷新描述!!	Destroy the NPC's Dao Foundation, making it impossible to practice\nReselect the NPC to refresh the description!!
+改变该NPC的位置到一个附近随机的一个可到达点(通常用来解决NPC卡住的问题)	Change the position of the NPC to a random reachable point nearby (usually used to solve the problem of NPC stuck)
+提升信徒信仰度成功!	Successfully enhance the faith of believers!
+不是神修或不可用导致提升信徒信仰度失败!	is not divine cultivation or unavailable, which leads to failure to promote believers' faith!
+降低信徒信仰度成功!	Successfully reduce the faith of believers!
+不是神修或不可用导致降低信徒信仰度失败!	is not divine cultivation or unavailable, resulting in failure to lower the faith of believers!
+招收信徒成功!	Successfully recruited believers!
+不是神修或不可用导致招收信徒失败!	is not divine cultivation or unavailable, resulting in failure to recruit believers!
+清空信徒成功!	Successfully cleared the followers!
+不是神修或不可用导致清空信徒失败!	is not divine cultivation or unavailable, which leads to failure to empty believers!
+清空神国全部建筑成功!	Successfully cleared all the buildings in the Kingdom of God!
+不是神修或不可用导致清空神国全部建筑失败!	is not divine repair or unavailable, and it fails to clear all the buildings in the kingdom of God!
+完成全部愿望成功!	Completed all wishes successfully!
+不是神修或不可用导致完成全部愿望失败!	is not a god repair or is unavailable, resulting in failure to complete all wishes!
+解锁神国全部建筑成功!	Successfully unlocked all the buildings in the Kingdom of God!
+不是神修或不可用导致解锁失败!	is not a god repair or unavailable, causing unlocking failure!
+NPC化形成功!	NPC transformed successfully!
+已化形!	has been transformed!
+化形失败!	failed to transform!
+改变NPC位置成功!	Successfully changed NPC position!
+改变NPC位置失败!	Failed to change NPC position!
+对道基的操作成功!	The operation of Doji is successful!
+对道基的操作失败!	failed in the operation of Doji!
+重生成功!	is reborn successfully!
+重生失败!	failed to rebirth!
+变成灵兽修改成功!	became a spirit beast and the modification was successful!
+变成灵兽修改失败!	became a spirit beast and the modification failed!
+变成妖兽修改成功!	became a monster and modified successfully!
+变成妖兽修改失败!	becomes a monster and the modification fails!
+突破瓶颈修改成功!	Break through the bottleneck and modify successfully!
+突破瓶颈修改失败!	Breaking through the bottleneck and modification failed!
+执念升级成功!	The obsession upgrade is successful!
+执念升级失败!	Persistent upgrade failed!
+执念全满成功!	The obsession is full of success!
+执念全满失败!	All obsessions fail!
+拉满五维成功!	Successfully pulled the five dimensions!
+拉满五维失败!	Failed to pull full five dimensions!
+清空执念成功!	successfully cleared the obsession!
+清空执念失败!	Failed to clear the obsession!
+提升境界成功!	Successfully upgrade the realm!
+提升境界失败!	Failed to improve the state!
+卸掉装备成功!	successfully removed the equipment!
+卸掉装备失败!	Failed to remove equipment!
+好感全满成功!	is very successful!
+好感全满失败!	All good feelings fail!
+好感归零成功!	Successfully reset to zero!
+好感归零失败!	Friendship reset failed!
+好感全负成功!	All negative feelings are successful!
+好感全负失败!	Failed with a negative impression!
+重置关系成功!	Successfully reset the relationship!
+重置关系失败!	Failed to reset relationship!
+变成傀儡成功!	becomes a puppet successfully!
+变成傀儡失败!	failed to become a puppet!
+变成僵尸成功!	becomes a zombie successfully!
+变成僵尸失败!	failed to become a zombie!
+杀死劫云成功!	Successfully killed Jieyun!
+杀死劫云失败!	Failed to kill Jieyun!
+再造身躯成功!	Successfully reconstructed body!
+再造身躯失败!	Failed to rebuild the body!
+尝试天雷轰杀成功!	Successfully attempted to kill with thunder!
+尝试天雷轰杀失败!	The attempt to kill by thunder failed!
+修复创伤成功!	Successfully repaired the wound!
+修复创伤失败!	Failed to repair trauma!
+击杀成功!	successfully killed!
+击杀失败!	failed to kill!
+拯救成功!	Successful rescue!
+拯救失败!	Rescue failed!
+强力拯救成功!	Powerful rescue success!
+强力拯救失败!	Powerful rescue failed!
+需求全满成功!	demand is fully successful!
+需求全满失败!	Failed to meet all requirements!
+需求全空成功!	All requirements are empty successfully!
+需求全空失败!	Failed with all empty requirements!
+去除耐药性成功!	successfully removed drug resistance!
+去除耐药性失败!	Failed to remove resistance!
+清除记忆成功!	Clear memory successfully!
+清除记忆失败!	Failed to clear memory!
+移除NPC成功!	Successfully removed NPC!
+移除NPC失败!	Failed to remove NPC!
+NPC禁止移动!	NPC is forbidden to move!
+NPC允许移动!	NPC is allowed to move!
+克隆NPC成功!	successfully cloned NPC!
+克隆NPC失败!	failed to clone NPC!
+死者复生成功!	Successfully resurrected the dead!
+死者复生失败!	The resurrection of the dead failed!
+启智成功!	Qizhi succeeded!
+启智失败!	Enlightenment failed!
+内心受到亿点伤害。	suffered 100 million points of damage inside.
+当前功能	current function
+BuffID	BuffID
+添加Buff	Add Buff
+移除Buff	Remove Buff
+特性ID	Feature ID
+添加特性	add features
+移除特性	remove feature
+经历ID	Experience ID
+添加经历	Add experience
+移除经历	removal experience
+心情ID	Mood ID
+添加心情	Add mood
+移除心情	Remove mood
+刷新列表	Refresh the list
+人物基础属性	Character basic attributes
+查看所有的Modifiers	View all Modifiers
+查看所有的Feature	View all Feature
+查看所有的Experience	View all Experience
+查看所有的Mood	View all Mood
+刷新人物列表成功!	Successfully refreshed the character list!
+刷新NPC列表成功!	Successfully refreshed the NPC list!
+当前选择的NPC	The currently selected NPC
+Modifier列表刷新成功!	Modifier list refreshed successfully!
+Feature列表刷新成功!	Feature list refreshed successfully!
+Experience列表刷新成功!	The Experience list refreshed successfully!
+Mood列表刷新成功!	Mood list refreshed successfully!
+类型修改成功!	type modified successfully!
+编号为空,修改失败!	number is empty, modification failed!
+编号溢出,修改失败!	number overflow, modification failed!
+附加值V	additional value V
+附加值P	additional value P
+基础值V	base value V
+基础值P	base value P
+全部有智慧的NPC，进入基础属性修改模块	All intelligent NPCs, enter the basic attribute modification module
+地图上的全部NPC，进入基础属性修改模块	​​All NPCs on the map, enter the basic attribute modification module
+全部Buff（词条），进入Modifier修改模块	All Buff (entry), enter Modifier modification module
+全部特性，进入特性修改模块	all features, enter the feature modification module
+全部经历，进入经历修改模块	All experience, enter the experience modification module
+全部心情，进入心情修改模块	All moods, enter the mood modification module
+功法秘籍:\n1.功法添加,功法换修.\n2.秘籍添加,秘籍移除.\n3.修改金丹值.	Cheats for exercises:\n1. Add exercises, change exercises.\n2. Add cheats, remove cheats.\n3. Modify gold core value.
+需求关系:\n1.修改,添加,移除人物称号.\n2.修改人物的需求(饥饿度,娱乐值等).\n3.修改人物间的关系.	Demand relationship:\n1. Modify, add, remove character titles.\n2. Modify the needs of the characters (hunger, entertainment value, etc.).\n3. Modify the relationship between the characters.
+其他体系:\n1.体修属性修改.\n2.妖兽思绪管理.	Other systems:\n1. Physical training attribute modification.\n2. Monster mind management.
+用来选中NPC	is used to select NPC
+用来粘贴来自“江湖管理”的数据	is used to paste data from "Jianghu Management"
+修改成功!	modified successfully!
+显示全部属性!	Show all attributes!
+粘贴成功!	Paste successfully!
+无数据!	No data!
+显示所有的人物.	Display all characters.
+显示所有的NPC.	Show all NPCs.
+进入更多设置成功!	Enter more settings successfully!
+当前选中的NPC为空或不可用!	The currently selected NPC is empty or unavailable!
+进入功法秘籍管理成功!	Successfully entered the Cheats Management!
+进入更多体系修改成功!	Enter more systems and modify successfully!
+查找的属性	Find attributes
+属性	attribute
+选中列表	selected list
+AllModifier列表	AllModifier list
+移除失败	removal failed
+Modifier列表--	Modifier list--
+全部特性列表	full feature list
+特性列表--	feature list--
+全部经历列表	All experience list
+经历列表--	Experience list--
+全部心情列表	All mood list
+移除全部时效心情!	Remove all aging mood!
+移除全部心情!	Remove all moods!
+心情列表--	Mood List--
