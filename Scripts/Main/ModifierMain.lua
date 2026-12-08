@@ -27,7 +27,7 @@ local System = CS.System
 if System ~= nil and System.DateTime ~= nil and System.DateTime.Now ~= nil then
 Key = string.sub(tostring(System.DateTime.Now.Ticks), -7, -1)
 end
-if (Adapter.register ~= nil) then
+if (Adapter ~= nil and Adapter.register ~= nil) then
 	Adapter:register(XT("MOD版修改器"), XT("打开面板"),
 	function()
 			 ModifierMain:OnHotKey("ModifierMain","down")
